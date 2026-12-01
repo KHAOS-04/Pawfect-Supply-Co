@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/logo-header.png" alt="Pawfect Supply Co. logo" width="100%">
+  <img src="logo-header.png" alt="Pawfect Supply Co. logo" width="100%">
 </p>
 
 <h1 align="center">Pawfect Supply Co.</h1>
