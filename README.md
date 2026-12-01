@@ -171,8 +171,6 @@ ICT 132 Final Project, BSCS 4B
 - Kia I. Soguilon
 - Kaye Emperado
 - AJ Dionio
-- Jito Aguadera
-- Eryth Gange
 
 ## Notes
 
